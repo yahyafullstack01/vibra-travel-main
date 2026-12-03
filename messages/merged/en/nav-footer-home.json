@@ -190,6 +190,70 @@
       }
     }
   },
+  "tripsPage": {
+    "eyebrow": "Open trips",
+    "title": "Upcoming Trips",
+    "subtitle": "Fixed-date padel holidays in Spain. Explore each trip, then book and pay securely through WeTravel — without the back-and-forth.",
+    "subtitleNote": "Want a trip built around your group? Get in touch for a bespoke experience.",
+    "bookNow": "Book Now",
+    "paySecurely": "Book & pay securely",
+    "contact": "Contact us",
+    "askQuestion": "Ask a Question",
+    "viewDetails": "View Details",
+    "backToTrips": "All trips",
+    "paymentNote": "Secure booking and payment via WeTravel. Complete your details and pay without leaving the booking flow.",
+    "emptyUpcoming": "New trips are coming soon. Check back shortly or contact us for a custom trip.",
+    "heroCtaBook": "Book Now",
+    "heroCtaContact": "Ask a Question",
+    "sectionOverview": "Trip overview",
+    "sectionAbout": "About the trip",
+    "sectionIncluded": "What's included",
+    "sectionNotIncluded": "What's not included",
+    "sectionPadel": "Padel experience",
+    "sectionItinerary": "Itinerary",
+    "sectionAccommodation": "Accommodation",
+    "sectionBooking": "Booking options & optional extras",
+    "sectionFaqs": "FAQs & booking conditions",
+    "sectionMedia": "Gallery",
+    "labelTripName": "Trip name",
+    "labelDestination": "Destination",
+    "labelDates": "Dates",
+    "labelDuration": "Duration",
+    "labelPricePerPerson": "Price per person",
+    "labelCurrency": "Currency",
+    "labelMaxGroup": "Maximum group size",
+    "labelAccommodation": "Accommodation",
+    "labelPadelCoaching": "Padel coaching",
+    "labelMatchPlay": "Match play / tournament",
+    "labelEventTickets": "Event tickets",
+    "labelMeals": "Meals",
+    "labelTransfers": "Transfers",
+    "labelActivities": "Activities / experiences",
+    "labelOther": "Other",
+    "labelFlights": "Flights",
+    "labelInsurance": "Travel insurance",
+    "labelMealsDrinks": "Meals / drinks not included",
+    "labelPersonalExpenses": "Personal expenses",
+    "labelClub": "Padel club",
+    "labelCoachingHours": "Coaching hours",
+    "labelMatchHours": "Match-play hours",
+    "labelTournament": "Tournament / Americano",
+    "labelCoaches": "Coaches",
+    "labelLevel": "Level",
+    "labelAdditional": "Additional information",
+    "labelHotelName": "Hotel name",
+    "labelHotelType": "Hotel type / rating",
+    "labelHotelLocation": "Location",
+    "labelRoomArrangement": "Room arrangement",
+    "labelBreakfast": "Breakfast",
+    "labelHotelWebsite": "Hotel website",
+    "labelStandardPackage": "Standard package",
+    "labelDeposit": "Deposit required",
+    "labelBalance": "Balance payment",
+    "labelBalanceDue": "Balance due date",
+    "labelOptionalExtras": "Optional extras",
+    "visitWebsite": "Visit hotel website"
+  },
   "upcomingTrips": {
     "eyebrow": "Book your spot",
     "title": "Upcoming Trips",
@@ -200,47 +264,278 @@
     "depositLabel": "Deposit",
     "dateFromLabel": "From",
     "dateToLabel": "to",
-    "viewAllTrips": "View all trips on WeTravel →",
+    "viewAllTrips": "View all trips →",
     "tabPrevious": "Previous trips",
     "tabUpcoming": "Upcoming trips →",
     "emptyPrevious": "Past trips will appear here once they wrap up.",
     "emptyUpcoming": "New trips are coming soon — check WeTravel for the latest.",
     "trips": [
       {
+        "slug": "real-betis-arsenal-champions-league-padel",
+        "title": "Real Betis vs Arsenal – Champions League Padel Experience",
+        "location": "Sevilla, Spain",
+        "dateFrom": "18 Jan 2027",
+        "dateTo": "21 Jan 2027",
+        "endsOn": "2027-01-21",
+        "price": "£895",
+        "deposit": "",
+        "image": "/images/trips/real-betis-arsenal-sevilla.jpg",
+        "imageAlt": "Real Betis stadium during a Champions League night in Sevilla",
+        "href": "https://www.wetravel.com/users/vibra-travel",
+        "wetravelUuid": "",
+        "wetravelUid": "",
+        "intro": [
+          "Experience four days in Sevilla combining padel, Andalusian culture and a Champions League night as Real Betis take on Arsenal.",
+          "Enjoy professional padel coaching, organised match play and the opportunity to play alongside local Spanish players, connecting with Sevilla's vibrant padel community. Away from the courts, discover the city's historic streets, enjoy a traditional tapas experience and soak up the atmosphere of a European football night.",
+          "This is more than a padel trip – it's an opportunity to experience Sevilla through sport, food, culture and the local community."
+        ],
+        "sections": [],
+        "details": {
+          "overview": {
+            "duration": "3 nights / 4 days",
+            "pricePerPerson": "£895",
+            "currency": "£",
+            "maxGroupSize": ""
+          },
+          "about": [
+            "Experience four days in Sevilla combining padel, Andalusian culture and a Champions League night as Real Betis take on Arsenal.",
+            "Enjoy professional padel coaching, organised match play and the opportunity to play alongside local Spanish players, connecting with Sevilla's vibrant padel community. Away from the courts, discover the city's historic streets, enjoy a traditional tapas experience and soak up the atmosphere of a European football night.",
+            "This is more than a padel trip – it's an opportunity to experience Sevilla through sport, food, culture and the local community."
+          ],
+          "included": {
+            "accommodation": "3 nights at NH Sevilla Plaza de Armas, a 4★ hotel.",
+            "padelCoaching": "5 hours of professional coaching.",
+            "matchPlay": "3 hours of organised match play.",
+            "eventTickets": "Real Betis vs Arsenal – Champions League.",
+            "meals": "Daily breakfast and hosted tapas experience.",
+            "transfers": "Airport transfers.",
+            "activities": "Welcome drink and organised games with local Spanish players.",
+            "other": ""
+          },
+          "notIncluded": {
+            "flights": "Flights.",
+            "travelInsurance": "Travel insurance.",
+            "mealsDrinks": "Meals and drinks unless stated.",
+            "personalExpenses": "",
+            "other": ""
+          },
+          "padel": {
+            "club": "ICÓNICO Padel Club, Sevilla.",
+            "coachingHours": "5 hours.",
+            "matchPlayHours": "3 hours.",
+            "tournament": "",
+            "coaches": "",
+            "level": "All levels welcome. Groups will be organised accordingly.",
+            "additional": "Professional coaching, organised games and the opportunity to play alongside local Spanish players."
+          },
+          "itinerary": [
+            {
+              "day": "Day 1",
+              "date": "Monday 18 January | Arrival & Welcome",
+              "description": "Arrival in Sevilla and hotel check-in.\n15:00–16:00 – Introductory coaching.\n16:00–17:00 – Social match play.\nWelcome drink at the club.\nOptional group dinner."
+            },
+            {
+              "day": "Day 2",
+              "date": "Tuesday 19 January | Padel & Tapas",
+              "description": "11:00–13:00 – Padel coaching.\nLunch and free time.\n14:30–16:30 – Match play with local players.\nEvening – Hosted Sevilla tapas experience."
+            },
+            {
+              "day": "Day 3",
+              "date": "Wednesday 20 January | Padel & Champions League",
+              "description": "10:00–12:00 – Padel session.\nAfternoon – Free time.\nOptional Sevilla FC stadium tour.\nEvening – Real Betis vs Arsenal, Champions League."
+            },
+            {
+              "day": "Day 4",
+              "date": "Thursday 21 January | Departure",
+              "description": "Breakfast at the hotel.\nAirport transfer and departure."
+            }
+          ],
+          "accommodation": {
+            "hotelName": "NH Sevilla Plaza de Armas",
+            "hotelType": "4★ hotel",
+            "location": "Central Sevilla",
+            "roomArrangement": "Shared double/twin room. Single supplement available.",
+            "breakfast": "Included daily.",
+            "description": "Modern 4★ hotel in central Sevilla, ideally located for exploring the city and enjoying the trip's activities.",
+            "website": "https://www.nh-hotels.com",
+            "images": [
+              "/images/trips/betis-arsenal/hotel-room.jpg",
+              "/images/trips/betis-arsenal/hotel-terrace.jpg",
+              "/images/trips/betis-arsenal/hotel-pool.jpg",
+              "/images/trips/betis-arsenal/hotel-restaurant.jpg"
+            ]
+          },
+          "booking": {
+            "standardPackage": {
+              "pricePerPerson": "£895",
+              "roomArrangement": "Shared double/twin room.",
+              "deposit": "",
+              "balancePayment": "",
+              "balanceDueDate": ""
+            },
+            "extras": [
+              {
+                "name": "Single Room Supplement",
+                "price": "£285",
+                "notes": "3 nights in a single occupancy room."
+              },
+              {
+                "name": "Additional Night – Sunday 17 January",
+                "price": "£160",
+                "notes": "Extend your stay in Sevilla with an extra night at NH Sevilla Plaza de Armas, including accommodation for Sunday night ahead of the start of the trip."
+              },
+              {
+                "name": "Non-playing partner",
+                "price": "£495",
+                "notes": "Join the trip and enjoy the hotel, cultural experiences, tapas and Champions League match, without participating in the padel sessions."
+              },
+              {
+                "name": "Additional padel",
+                "price": "On request",
+                "notes": "Available on request."
+              },
+              {
+                "name": "Additional activities",
+                "price": "On request",
+                "notes": "Sevilla FC stadium tour and other experiences, subject to availability."
+              }
+            ]
+          },
+          "faqs": [],
+          "media": {
+            "gallery": [
+              "/images/trips/real-betis-arsenal-sevilla.jpg",
+              "/images/trips/betis-arsenal/plaza-espana.jpg",
+              "/images/trips/betis-arsenal/sevilla-skyline.jpg",
+              "/images/trips/betis-arsenal/padel-iconico.jpg",
+              "/images/trips/betis-arsenal/padel-coaching.jpg",
+              "/images/trips/betis-arsenal/padel-group.jpg",
+              "/images/trips/betis-arsenal/padel-outdoor.jpg",
+              "/images/trips/betis-arsenal/padel-vibra-bag.jpg",
+              "/images/trips/betis-arsenal/tapas.jpg",
+              "/images/trips/betis-arsenal/hotel-room.jpg",
+              "/images/trips/betis-arsenal/hotel-terrace.jpg",
+              "/images/trips/betis-arsenal/hotel-pool.jpg"
+            ]
+          }
+        }
+      },
+      {
+        "slug": "sevilla-padel-weekend-april",
         "title": "Sevilla Padel Weekend, April",
         "location": "Seville, Spain",
         "dateFrom": "28 Apr 2026",
         "dateTo": "1 May 2026",
+        "endsOn": "2026-05-01",
         "price": "",
         "deposit": "",
         "image": "/images/destinations/sevilla.jpg",
         "imageAlt": "Sevilla padel weekend",
         "href": "https://www.wetravel.com/trips/3-nights-in-sevilla-april-vibra-travel-2502608401",
-        "sections": []
+        "wetravelUuid": "",
+        "wetravelUid": "",
+        "intro": [
+          "Three nights in the heart of Seville: morning padel at a top local club, afternoons exploring the old town, and evenings of tapas with Charlie.",
+          "Ideal for individuals, couples and small groups who want a short, high-quality Spanish padel escape."
+        ],
+        "sections": [
+          {
+            "title": "What's included",
+            "items": [
+              "Central hotel stay with breakfast",
+              "Padel coaching and court time",
+              "Transfers to the club",
+              "Tapas evening with a local host",
+              "On-trip support from Vibra Travel"
+            ]
+          },
+          {
+            "title": "Highlights",
+            "items": [
+              "Play at Iconico and meet local players",
+              "Wander Seville’s historic centre between sessions",
+              "A perfect mix of sport, food and culture"
+            ]
+          }
+        ]
       },
       {
+        "slug": "barcelona-padel-weekend-june",
         "title": "Barcelona Padel Weekend, June",
         "location": "Barcelona, Spain",
         "dateFrom": "25 Jun 2026",
         "dateTo": "28 Jun 2026",
+        "endsOn": "2026-06-28",
         "price": "",
         "deposit": "",
         "image": "/images/destinations/barcelona.jpg",
         "imageAlt": "Barcelona padel weekend",
         "href": "https://www.wetravel.com/trips/3-nights-in-june-barcelona-vibra-travel-4689143995",
-        "sections": []
+        "wetravelUuid": "",
+        "wetravelUid": "",
+        "intro": [
+          "A long weekend of padel in Barcelona — quality courts and coaching, plus time to soak up the city, food and Mediterranean energy.",
+          "Book your place for June and join a small group of players for an easy, well-organised escape."
+        ],
+        "sections": [
+          {
+            "title": "What's included",
+            "items": [
+              "Accommodation in Barcelona",
+              "Padel sessions and coaching",
+              "Local club experience",
+              "Shared meals and city moments",
+              "Hosted support throughout the trip"
+            ]
+          },
+          {
+            "title": "Highlights",
+            "items": [
+              "Play padel in one of Europe’s most vibrant cities",
+              "Balance court time with Barcelona culture",
+              "Meet fellow players in a friendly group setting"
+            ]
+          }
+        ]
       },
       {
+        "slug": "la-tomatina-padel-valencia",
         "title": "La Tomatina Padel Experience - Valencia",
         "location": "Valencia, Spain",
         "dateFrom": "24 Aug 2026",
         "dateTo": "29 Aug 2026",
+        "endsOn": "2026-08-29",
         "price": "",
         "deposit": "",
         "image": "/images/groups/groups-theme-tomatina.jpg",
         "imageAlt": "La Tomatina padel experience in Valencia",
         "href": "https://www.wetravel.com/trips/la-tomatina-padel-experience-valencia-vibra-travel-2317553877",
-        "sections": []
+        "wetravelUuid": "",
+        "wetravelUid": "",
+        "intro": [
+          "Padel in Valencia paired with one of Spain’s most famous festivals — La Tomatina. Court time, city life, and an unforgettable cultural moment.",
+          "A longer trip for players who want more than a weekend: sport, celebration and Mediterranean Spain."
+        ],
+        "sections": [
+          {
+            "title": "What's included",
+            "items": [
+              "Multi-night stay in Valencia",
+              "Padel coaching and match play",
+              "La Tomatina festival experience",
+              "Local food and cultural activities",
+              "Full trip hosting and coordination"
+            ]
+          },
+          {
+            "title": "Highlights",
+            "items": [
+              "Combine serious padel with a once-a-year Spanish festival",
+              "Discover Valencia’s courts, beaches and old town",
+              "Travel with a small, organised Vibra group"
+            ]
+          }
+        ]
       }
     ]
   },

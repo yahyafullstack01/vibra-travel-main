@@ -50,6 +50,9 @@ export function Header() {
             </Link>
           </div>
           <nav className={styles.desktopLinks} aria-label={t("nav.groups")}>
+            <Link href="/trips" className={styles.navItem}>
+              <span className={styles.headerText}>{t("nav.trips")}</span>
+            </Link>
             <Link href="/groups" className={styles.navItem}>
               <span className={styles.headerText}>{t("nav.groups")}</span>
             </Link>
@@ -141,6 +144,13 @@ export function Header() {
             className={`${styles.mobileMenu} ${isMobileMenuOpen ? styles.mobileMenuOpen : ""}`}
           >
             <div className={styles.mobileMenuItems}>
+              <Link
+                href="/trips"
+                className={styles.mobileNavLink}
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <span className={styles.mobileNavText}>{t("nav.trips")}</span>
+              </Link>
               <Link
                 href="/groups"
                 className={styles.mobileNavLink}

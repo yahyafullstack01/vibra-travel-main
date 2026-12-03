@@ -102,6 +102,9 @@ export function Footer() {
           <div className={styles.footerColumn}>
             <p className={styles.tripsTitle}>{t("footer.explore")}</p>
             <div className={styles.links}>
+              <Link href="/trips" className="nav-link">
+                <p className={styles.buttonText}>{t("nav.trips")}</p>
+              </Link>
               <Link href="/groups" className="nav-link">
                 <p className={styles.buttonText}>{t("nav.groups")}</p>
               </Link>
