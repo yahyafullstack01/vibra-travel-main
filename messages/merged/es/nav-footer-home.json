@@ -357,6 +357,291 @@
         }
       },
       {
+        "slug": "hexagon-cup-padel-weekend-madrid",
+        "title": "Hexagon Cup Padel Weekend – Madrid",
+        "location": "Madrid, España",
+        "dateFrom": "21 ene 2027",
+        "dateTo": "24 ene 2027",
+        "endsOn": "2027-01-24",
+        "price": "€975",
+        "deposit": "",
+        "image": "/images/trips/hexagon-cup-madrid.jpg",
+        "imageAlt": "Arena de pádel Hexagon Cup en Madrid",
+        "href": "https://www.wetravel.com/trips/hexagon-cup-padel-weekend-vibra-travel-5220420661",
+        "wetravelUuid": "",
+        "wetravelUid": "",
+        "intro": [
+          "Experience four days in Madrid combining professional padel coaching, competitive match play, local Spanish culture and one of the biggest events in the padel calendar: the Hexagon Cup.",
+          "Enjoy personalised coaching at Wellsport Padel Academy, take part in an Americano tournament alongside local Spanish players and connect with Madrid's thriving padel community.",
+          "Away from the courts, experience the excitement of the Hexagon Cup, with tickets to the semi-finals and finals, giving you the opportunity to watch some of the world's best players compete live.",
+          "A weekend combining great padel, local experiences and world-class professional sport in the Spanish capital."
+        ],
+        "sections": [],
+        "details": {
+          "overview": {
+            "duration": "3 nights / 4 days",
+            "pricePerPerson": "€975",
+            "currency": "€",
+            "maxGroupSize": ""
+          },
+          "about": [
+            "Experience four days in Madrid combining professional padel coaching, competitive match play, local Spanish culture and one of the biggest events in the padel calendar: the Hexagon Cup.",
+            "Enjoy personalised coaching at Wellsport Padel Academy, take part in an Americano tournament alongside local Spanish players and connect with Madrid's thriving padel community.",
+            "Away from the courts, experience the excitement of the Hexagon Cup, with tickets to the semi-finals and finals, giving you the opportunity to watch some of the world's best players compete live.",
+            "A weekend combining great padel, local experiences and world-class professional sport in the Spanish capital."
+          ],
+          "included": {
+            "accommodation": "3 nights in a 4★ or boutique hotel in Madrid. Shared double/twin room (single occupancy available).",
+            "padelCoaching": "5 hours of professional group coaching at Wellsport Padel Academy.",
+            "matchPlay": "Organised social match play and Americano tournament with local Spanish players.",
+            "eventTickets": "Hexagon Cup tickets for the semi-finals and final.",
+            "meals": "Daily breakfast and group lunches at Wellsport Padel Academy.",
+            "transfers": "Private departure transfer to Madrid Airport.",
+            "activities": "Welcome drink on arrival.",
+            "other": ""
+          },
+          "notIncluded": {
+            "flights": "Flights.",
+            "travelInsurance": "Personal travel and health insurance.",
+            "mealsDrinks": "Meals and drinks unless specifically stated.",
+            "personalExpenses": "",
+            "other": "Optional experiences and additional activities."
+          },
+          "padel": {
+            "club": "Wellsport Padel Academy, Madrid.",
+            "coachingHours": "5 hours of professional group coaching.",
+            "matchPlayHours": "Organised social match play and Americano tournament with local players.",
+            "tournament": "Americano tournament alongside local Spanish players.",
+            "coaches": "Professional padel coaching team at Wellsport Padel Academy.",
+            "level": "All levels welcome. Groups will be organised accordingly.",
+            "additional": "Small-group coaching, organised games and the opportunity to play alongside local Spanish players, offering an introduction to Madrid's local padel community."
+          },
+          "itinerary": [
+            {
+              "day": "Day 1",
+              "date": "Thursday 21 January | Arrival & Welcome",
+              "description": "Arrival in Madrid and hotel check-in.\n15:00–16:00 – Introductory padel coaching at Wellsport Padel Academy.\n16:00–17:00 – Social match play and court time.\nWelcome drink.\nOptional group welcome dinner."
+            },
+            {
+              "day": "Day 2",
+              "date": "Friday 22 January | Padel & Local Players",
+              "description": "10:00–12:00 – Professional padel coaching.\n12:00–14:00 – Americano tournament with local Spanish players.\n14:00 – Group lunch at the club.\nEvening – Free time to explore Madrid, with recommendations from the Vibra Travel team."
+            },
+            {
+              "day": "Day 3",
+              "date": "Saturday 23 January | Padel & Hexagon Cup",
+              "description": "Morning – Two hours of professional padel coaching.\nFood included at the club.\nAfternoon/evening – Head to the Hexagon Cup to watch some of the world's best padel players compete."
+            },
+            {
+              "day": "Day 4",
+              "date": "Sunday 24 January | Hexagon Cup Finals & Departure",
+              "description": "Morning – Two hours of professional padel coaching.\nFood included at the club.\nAfternoon – Return to the Hexagon Cup to enjoy the finals.\nEvening – Departure."
+            }
+          ],
+          "accommodation": {
+            "hotelName": "4★ or boutique hotel",
+            "hotelType": "4★ or boutique hotel",
+            "location": "Madrid, Spain",
+            "roomArrangement": "Shared double/twin room. Single occupancy available.",
+            "breakfast": "Included daily.",
+            "description": "Comfortable 4★ or boutique accommodation in Madrid, providing a convenient base for the padel sessions, city experiences and Hexagon Cup.",
+            "website": "",
+            "images": [
+              "/images/trips/hexagon-cup-madrid/hotel-lounge.jpg"
+            ]
+          },
+          "booking": {
+            "standardPackage": {
+              "pricePerPerson": "€975",
+              "roomArrangement": "Shared double/twin room.",
+              "deposit": "",
+              "balancePayment": "",
+              "balanceDueDate": ""
+            },
+            "extras": [
+              {
+                "name": "Single room supplement",
+                "price": "€285",
+                "notes": "Single occupancy accommodation for the three nights."
+              },
+              {
+                "name": "Additional nights",
+                "price": "€250",
+                "notes": "Extend your stay in Madrid with additional hotel nights."
+              },
+              {
+                "name": "Additional padel",
+                "price": "On request",
+                "notes": "Extra coaching sessions and/or court time at Wellsport Padel Academy."
+              },
+              {
+                "name": "Additional activities and experiences",
+                "price": "On request",
+                "notes": "Optional experiences can be arranged, including: Real Madrid Bernabéu Stadium Tour; Madrid city tour; tapas and food experiences; padel-specific fitness sessions; physiotherapy or sports massage; yoga and recovery sessions; additional cultural experiences and tours. Prices and availability on request."
+              }
+            ]
+          },
+          "faqs": [],
+          "media": {
+            "gallery": [
+              "/images/trips/hexagon-cup-madrid.jpg",
+              "/images/trips/hexagon-cup-madrid/madrid-skyline.jpg",
+              "/images/trips/hexagon-cup-madrid/mercado-san-miguel.jpg",
+              "/images/trips/hexagon-cup-madrid/padel-wellsport.jpg",
+              "/images/trips/hexagon-cup-madrid/padel-coaching.jpg",
+              "/images/trips/hexagon-cup-madrid/hexagon-match.jpg",
+              "/images/trips/hexagon-cup-madrid/tapas-jamon.jpg",
+              "/images/trips/hexagon-cup-madrid/hotel-lounge.jpg"
+            ]
+          }
+        }
+      },
+      {
+        "slug": "sevilla-to-cadiz-carnival-padel",
+        "title": "Sevilla a Cádiz – Carnaval y Pádel",
+        "location": "Sevilla y Cádiz, España",
+        "dateFrom": "4 feb 2027",
+        "dateTo": "7 feb 2027",
+        "endsOn": "2027-02-07",
+        "price": "€975",
+        "deposit": "",
+        "image": "/images/trips/sevilla-cadiz-carnival.jpg",
+        "imageAlt": "Carroza del Carnaval de Cádiz con disfraces coloridos",
+        "href": "https://www.wetravel.com/trips/sevilla-to-cadiz-carnival-padel-vibra-travel-9598310598",
+        "wetravelUuid": "",
+        "wetravelUid": "",
+        "intro": [
+          "Experience four days in Andalucía combining quality padel, authentic Sevillian culture and an unforgettable day at the famous Cádiz Carnival.",
+          "Based in the heart of Sevilla, this hosted getaway brings together two of southern Spain's most iconic destinations. Enjoy professional padel coaching, organised match play and Americano sessions alongside local Spanish players, before discovering Sevilla through its traditional tapas bars and historic streets.",
+          "The highlight is a full day at Cádiz Carnival, experiencing its colourful costumes, music, famous chirigotas and incredible street atmosphere.",
+          "A long weekend of padel, food, culture and one of Spain's most unique celebrations."
+        ],
+        "sections": [],
+        "details": {
+          "overview": {
+            "duration": "3 nights / 4 days",
+            "pricePerPerson": "€975",
+            "currency": "€",
+            "maxGroupSize": ""
+          },
+          "about": [
+            "Experience four days in Andalucía combining quality padel, authentic Sevillian culture and an unforgettable day at the famous Cádiz Carnival.",
+            "Based in the heart of Sevilla, this hosted getaway brings together two of southern Spain's most iconic destinations. Enjoy professional padel coaching, organised match play and Americano sessions alongside local Spanish players, before discovering Sevilla through its traditional tapas bars and historic streets.",
+            "The highlight is a full day at Cádiz Carnival, experiencing its colourful costumes, music, famous chirigotas and incredible street atmosphere.",
+            "A long weekend of padel, food, culture and one of Spain's most unique celebrations."
+          ],
+          "included": {
+            "accommodation": "3 nights at NH Sevilla Plaza de Armas, a 4★ hotel.",
+            "padelCoaching": "8 hours of organised padel activities, including professional coaching and match play.",
+            "matchPlay": "Games alongside local Spanish players. All court hire and equipment included.",
+            "eventTickets": "Full-day Cádiz Carnival experience.",
+            "meals": "Daily breakfast and hosted tapas experience.",
+            "transfers": "Return transport between Sevilla and Cádiz for Carnival.",
+            "activities": "Welcome drinks at the padel club.",
+            "other": ""
+          },
+          "notIncluded": {
+            "flights": "Flights.",
+            "travelInsurance": "Travel insurance.",
+            "mealsDrinks": "Meals and drinks unless specifically stated.",
+            "personalExpenses": "Personal expenses.",
+            "other": "Optional activities and experiences."
+          },
+          "padel": {
+            "club": "ICÓNICO Padel Club, Sevilla.",
+            "coachingHours": "8 hours of organised padel activities.",
+            "matchPlayHours": "Professional coaching, organised match play and Americano sessions.",
+            "tournament": "Americano sessions alongside local Spanish players.",
+            "coaches": "",
+            "level": "All levels welcome. Groups will be organised accordingly.",
+            "additional": "Enjoy professional coaching, organised games and the opportunity to connect with Sevilla's local padel community. All court hire and equipment included."
+          },
+          "itinerary": [
+            {
+              "day": "Day 1",
+              "date": "Thursday 4 February | Arrival & Welcome",
+              "description": "Arrival in Sevilla and hotel check-in.\nPadel session at ICÓNICO Padel Club.\nWelcome drinks at the club.\nOptional group dinner in Sevilla."
+            },
+            {
+              "day": "Day 2",
+              "date": "Friday 5 February | Padel & Tapas",
+              "description": "Padel coaching and organised match play.\nLunch and free time.\nEvening – Hosted Sevilla tapas experience, visiting local favourites and enjoying traditional Andalusian food and drinks."
+            },
+            {
+              "day": "Day 3",
+              "date": "Saturday 6 February | Cádiz Carnival",
+              "description": "Travel from Sevilla to Cádiz.\nFull day experiencing the famous Cádiz Carnival.\nExplore the historic centre and Carnival streets.\nEnjoy the colourful costumes, chirigotas, music and street performances.\nFree time for tapas, drinks and exploring the Carnival at your own pace.\nReturn transport to Sevilla."
+            },
+            {
+              "day": "Day 4",
+              "date": "Sunday 7 February | Padel & Departure",
+              "description": "Final padel session and Americano alongside local Spanish players.\nDrinks and tapas at the club.\nDeparture and onward travel from Sevilla."
+            }
+          ],
+          "accommodation": {
+            "hotelName": "NH Sevilla Plaza de Armas",
+            "hotelType": "4★ hotel",
+            "location": "Central Sevilla, Spain",
+            "roomArrangement": "Shared double/twin room. Single supplement available.",
+            "breakfast": "Included daily.",
+            "description": "Modern 4★ hotel in central Sevilla, ideally located for exploring the city and enjoying the trip's activities.",
+            "website": "https://www.nh-hotels.com",
+            "images": [
+              "/images/trips/betis-arsenal/hotel-room.jpg",
+              "/images/trips/betis-arsenal/hotel-terrace.jpg",
+              "/images/trips/betis-arsenal/hotel-pool.jpg",
+              "/images/trips/betis-arsenal/hotel-restaurant.jpg"
+            ]
+          },
+          "booking": {
+            "standardPackage": {
+              "pricePerPerson": "€975",
+              "roomArrangement": "Shared double/twin room.",
+              "deposit": "",
+              "balancePayment": "",
+              "balanceDueDate": ""
+            },
+            "extras": [
+              {
+                "name": "Single Room Supplement",
+                "price": "€240",
+                "notes": "3 nights in a single occupancy room."
+              },
+              {
+                "name": "Additional Night",
+                "price": "€220 per night",
+                "notes": "Extend your stay in Sevilla with an extra night at NH Sevilla Plaza de Armas."
+              },
+              {
+                "name": "Non-playing partner",
+                "price": "€500",
+                "notes": "Join the trip and enjoy the hotel, cultural experiences, tapas and Cádiz Carnival without participating in the padel sessions."
+              },
+              {
+                "name": "Additional activities",
+                "price": "On request",
+                "notes": "Optional Sevilla experiences, including stadium tours and other cultural activities, subject to availability."
+              }
+            ]
+          },
+          "faqs": [],
+          "media": {
+            "gallery": [
+              "/images/trips/sevilla-cadiz-carnival.jpg",
+              "/images/trips/sevilla-cadiz-carnival/padel-iconico-outdoor.jpg",
+              "/images/trips/sevilla-cadiz-carnival/padel-iconico-indoor.jpg",
+              "/images/trips/sevilla-cadiz-carnival/padel-group.jpg",
+              "/images/trips/sevilla-cadiz-carnival/padel-coaching.jpg",
+              "/images/trips/sevilla-cadiz-carnival/club-lounge.jpg",
+              "/images/trips/sevilla-cadiz-carnival/tapas.jpg",
+              "/images/trips/sevilla-cadiz-carnival/club-lockers.jpg",
+              "/images/trips/sevilla-cadiz-carnival/club-gym.jpg",
+              "/images/trips/sevilla-cadiz-carnival/cadiz-carnival.jpg"
+            ]
+          }
+        }
+      },
+      {
         "title": "Fin de semana de pádel en Sevilla, abril",
         "location": "Sevilla, España",
         "dateFrom": "28 abr 2026",

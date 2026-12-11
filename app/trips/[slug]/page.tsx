@@ -7,6 +7,8 @@ type PageProps = {
   params: Promise<{ slug: string }>;
 };
 
+export const dynamicParams = true;
+
 export function generateStaticParams() {
   return getAllTripSlugs().map((slug) => ({ slug }));
 }

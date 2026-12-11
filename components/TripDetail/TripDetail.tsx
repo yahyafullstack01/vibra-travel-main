@@ -195,14 +195,33 @@ export function TripDetail({ slug }: TripDetailProps) {
     ? d.accommodation.images
     : pickImages(gallery, ["hotel"], 4);
 
-  const aboutImages = pickImages(gallery, ["plaza", "skyline"], 2);
+  const aboutImages = pickImages(
+    gallery,
+    ["plaza", "skyline", "mercado", "madrid", "carnival", "cadiz", "outdoor"],
+    2
+  );
   const padelImages = pickImages(
     gallery,
-    ["coaching", "group", "outdoor", "iconico", "padel"],
+    ["coaching", "wellsport", "group", "outdoor", "iconico", "padel"],
     3
   );
-  const foodImages = pickImages(gallery, ["tapas", "restaurant", "food"], 1);
-  const matchImages = pickImages(gallery, ["real-betis-arsenal-sevilla"], 1);
+  const foodImages = pickImages(
+    gallery,
+    ["tapas", "jamon", "lounge", "restaurant", "food"],
+    1
+  );
+  const matchImages = pickImages(
+    gallery,
+    [
+      "carnival",
+      "cadiz",
+      "hexagon-match",
+      "hexagon-cup",
+      "real-betis-arsenal-sevilla",
+      "match",
+    ],
+    1
+  );
   const itineraryImages = [
     padelImages[0] || gallery[1],
     foodImages[0] || gallery[2],
