@@ -68,7 +68,7 @@ export function WeTravelBookButton({
         type="button"
         className={`wtrvl-checkout_button ${classes}`}
         data-env={WETRAVEL_ENV}
-        data-version="v0.3"
+        data-version="v0.4"
         data-uid={uid || undefined}
         data-uuid={uuid}
         // WeTravel's script reads the href attribute on the button node
